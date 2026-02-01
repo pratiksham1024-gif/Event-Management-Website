@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Event Booking</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: url('gallery3.jpg') no-repeat center center fixed;
+            background-size: cover;
+            color: #fff;
+        }
+
+        .container {
+            background-color: rgba(255, 182, 193, 0.85); /* semi-transparent pink overlay */
+            max-width: 800px;
+            margin: 60px auto;
+            padding: 40px 30px;
+            text-align: center;
+            border-radius: 20px;
+            box-shadow: 0 0 20px rgba(0,0,0,0.2);
+        }
+
+        h1 {
+            color: #8b005d;
+            font-size: 2.5em;
+            margin-bottom: 20px;
+        }
+
+        h2 {
+            color: #a1006b;
+            font-size: 1.8em;
+            margin-bottom: 30px;
+        }
+
+        .event-links a {
+            display: block;
+            margin: 15px auto;
+            padding: 15px 30px;
+            width: 300px;
+            text-decoration: none;
+            background-color: #ff69b4;
+            color: white;
+            border-radius: 10px;
+            font-size: 1.1em;
+            transition: 0.3s ease;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        .event-links a:hover {
+            background-color: #ff1493;
+            transform: scale(1.05);
+        }
+
+        @media (max-width: 500px) {
+            .event-links a {
+                width: 90%;
+            }
+
+            .container {
+                margin: 20px;
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>Thank You for Deciding to Celebrate Your Event with Us!</h1>
+        <h2>Which Event Would You Like to Book?</h2>
+
+        <div class="event-links">
+            <a href="http://localhost/event/Wedding.html">Book your Wedding Event</a>
+            <a href="http://localhost/event/engagement.html">Book your Engagement Event</a>
+            <a href="http://localhost/event/bday.html">Book your Birthday Party</a>
+            <a href="http://localhost/event/btb.html">Book your Bride-To-Be Event</a>
+            <a href="http://localhost/event/anyother.html">Book another Type of Event</a>
+        </div>
+    </div>
+
+</body>
+</html>

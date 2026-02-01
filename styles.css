@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Invitation Card Services</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f9f9f9;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background: #b62b2b;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav {
+            background: #333;
+            padding: 10px 0;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            padding: 10px 20px;
+            display: inline-block;
+        }
+
+        nav a:hover {
+            background: #b62b2b;
+        }
+
+        .hero {
+            background: url('https://images.unsplash.com/photo-1573164574572-cb89e39749b4?auto=format&fit=crop&w=1350&q=80') no-repeat center center/cover;
+            color: white;
+            text-align: center;
+            padding: 100px 20px;
+        }
+
+        .hero h1 {
+            font-size: 48px;
+            margin-bottom: 10px;
+        }
+
+        .section {
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        .services {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+        }
+
+        .service {
+            background: white;
+            border: 1px solid #ddd;
+            border-radius: 10px;
+            padding: 20px;
+            margin: 10px;
+            width: 250px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        footer {
+            background: #333;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Elegant Invites</h1>
+        <p>Your One-Stop Invitation Card Design & Printing Service</p>
+    </header>
+
+    <nav>
+        <a href="#services">Services</a>
+        <a href="#about">About Us</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <section class="hero">
+        <h1>Beautiful Invitations for Every Occasion</h1>
+        <p>Weddings • Birthdays • Anniversaries • Baby Showers • Corporate Events</p>
+    </section>
+
+    <section id="services" class="section">
+        <h2>Our Services</h2>
+        <div class="services">
+            <div class="service">
+                <h3>Wedding Cards</h3>
+                <p>Elegant and custom-designed wedding invitation cards tailored to your theme.</p>
+            </div>
+            <div class="service">
+                <h3>Birthday Invites</h3>
+                <p>Fun and colorful birthday invitations for kids, teens, and adults.</p>
+            </div>
+            <div class="service">
+                <h3>Corporate Invitations</h3>
+                <p>Professional designs for business events, product launches, and more.</p>
+            </div>
+            <div class="service">
+                <h3>Digital Invitations</h3>
+                <p>Eco-friendly e-invites with animations, RSVP features, and sharing options.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="section">
+        <h2>About Us</h2>
+        <p>We are a creative team specializing in crafting beautiful, memorable invitations for all occasions. Whether it's a grand wedding or a cozy birthday, we bring your vision to life with elegance and style.</p>
+    </section>
+
+    <section id="contact" class="section">
+        <h2>Contact Us</h2>
+        <p>Email: info@elegantinvites.com | Phone: +1 234 567 8901</p>
+        <p>Follow us on Instagram, Facebook & Pinterest for inspiration!</p>
+    </section>
+
+    <footer>
+        &copy; 2025 Elegant Invites. All rights reserved.
+    </footer>
+
+</body>
+</html>
